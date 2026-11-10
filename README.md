@@ -53,6 +53,19 @@ Official blacklist registry and infrastructure enforcement log maintained by Col
 
 ---
 
+## ⚡ Neutralized Infrastructure (Batch #05)
+
+| Entity Name | Target Domain | Threat Vector | Status |
+| :--- | :--- | :--- | :--- |
+| Aurals | `aurals.top` | Phishing & Financial Fraud | Suspended |
+| Wantons Group | `wantonsgroup.com` | Phishing & Financial Fraud | Suspended |
+| Suro | `suro.ltd` | Phishing & Financial Fraud | Suspended |
+| GCG2 | `gcg2.live` | Phishing & Financial Fraud | Suspended |
+| GCG3 | `gcg3.org` | Phishing & Financial Fraud | Suspended |
+| GCG Finance | `gcg.finance` | Phishing & Financial Fraud | Suspended |
+
+---
+
 ### 🛡️ Official Verification & Support
 
 Cold Reckoning operates strictly within cyber threat intelligence, abuse policy enforcement, and anti-fraud investigation.
