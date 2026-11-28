@@ -66,6 +66,19 @@ Official blacklist registry and infrastructure enforcement log maintained by Col
 
 ---
 
+## ⚡ Neutralized Infrastructure (Batch #06)
+
+| Entity Name | Target Domain | Threat Vector | Status |
+| :--- | :--- | :--- | :--- |
+| Lidna | `lidna.top` | Phishing & Financial Fraud | Suspended |
+| Lidna Growth | `lidna-growth.online` | Phishing & Financial Fraud | Suspended |
+| Alnahal | `alnahal.shop` | Phishing & Financial Fraud | Suspended |
+| Alnahal Trading | `alnahaltrading.com` | Phishing & Financial Fraud | Suspended |
+| FundFX | `fundfx.io` | Phishing & Financial Fraud | Suspended |
+| ProCash | `procash.ltd` | Phishing & Financial Fraud | Suspended |
+
+---
+
 ### 🛡️ Official Verification & Support
 
 Cold Reckoning operates strictly within cyber threat intelligence, abuse policy enforcement, and anti-fraud investigation.
