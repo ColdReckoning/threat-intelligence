@@ -79,6 +79,32 @@ Official blacklist registry and infrastructure enforcement log maintained by Col
 
 ---
 
+## ⚡ Neutralized Infrastructure (Batch #07)
+
+| Entity Name | Target Domain | Threat Vector | Status |
+| :--- | :--- | :--- | :--- |
+| Bynix | `bynix.online` | Phishing & Financial Fraud | Suspended |
+| Bynix | `bynix.net` | Phishing & Financial Fraud | Suspended |
+| Bynix | `bynix.market` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.xyz` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.pro` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.online` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.live` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.help` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.forex` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.cash` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.capital` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.broker` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.blog` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.app` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.markets` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.info` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.biz` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.io` | Phishing & Financial Fraud | Suspended |
+| Bynix Broker | `bynixbroker.space` | Phishing & Financial Fraud | Suspended |
+
+---
+
 ### 🛡️ Official Verification & Support
 
 Cold Reckoning operates strictly within cyber threat intelligence, abuse policy enforcement, and anti-fraud investigation.
