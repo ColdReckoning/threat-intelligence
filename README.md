@@ -105,6 +105,23 @@ Official blacklist registry and infrastructure enforcement log maintained by Col
 
 ---
 
+## ⚡ Neutralized Infrastructure (Batch #08)
+
+| Entity Name | Target Domain | Threat Vector | Status |
+| :--- | :--- | :--- | :--- |
+| Marsses Stake | `marsses-stake.is` | Phishing & Financial Fraud | Suspended |
+| Bixin USA | `bixinusa.com` | Phishing & Financial Fraud | Suspended |
+| Quantzq | `quantzq.top` | Phishing & Financial Fraud | Suspended |
+| XDarkAI | `xdarkai.com` | Phishing & Financial Fraud | Suspended |
+| XFund | `xfund.one` | Phishing & Financial Fraud | Suspended |
+| UU Spin Club | `uuspinclub.com` | Phishing & Financial Fraud | Suspended |
+| Miners Worlds | `minersworlds.com` | Phishing & Financial Fraud | Suspended |
+| GGMiner | `ggminer.org` | Phishing & Financial Fraud | Suspended |
+| PlayBetWave | `playbetwave.sbs` | Phishing & Financial Fraud | Suspended |
+| Fortis | `fortis.gold` | Phishing & Financial Fraud | Suspended |
+
+---
+
 ### 🛡️ Official Verification & Support
 
 Cold Reckoning operates strictly within cyber threat intelligence, abuse policy enforcement, and anti-fraud investigation.
